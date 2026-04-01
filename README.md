@@ -38,7 +38,7 @@ This single command builds and starts **three services**:
 | **backend**  | Go REST API                     | http://localhost:8080         |
 | **redis**    | Redis 7 (data persistence)      | `localhost:6379`             |
 
-The frontend proxies all `/api/*` requests to the backend automatically via Nginx, so you only need to open **http://localhost:3000** in your browser.
+The frontend proxies all `/api/*` requests to the backend automatically via Nginx, so you only need to open **http://localhost:3000** in your browser. Please do not forget to submit the changes that you have done with pack-sizes (add/revmove) by clicking the "Submit pack sizes change" button!!!
 
 ### 3. Verify it's running
 
